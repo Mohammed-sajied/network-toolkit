@@ -28,4 +28,4 @@ python scanner.py 127.0.0.1
 
 ## Disclaimer
 
-Only scan devices and networks you own
+Only scan devices and networks you own or have permission to test.
